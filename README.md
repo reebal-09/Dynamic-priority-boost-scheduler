@@ -74,12 +74,7 @@ Dynamic-Priority-Boost-Scheduler/
 └─ README.md
 ```
 
-## Team (fill in)
-- Member 1: __________________ (Role: ____________)
-- Member 2: __________________ (Role: ____________)
-- Member 3: __________________ (Role: ____________)
-- Member 4: __________________ (Role: ____________)
-- Member 5: __________________ (Role: ____________)
+
 
 ## License
 For academic / educational use.
